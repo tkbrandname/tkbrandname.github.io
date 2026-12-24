@@ -1,5 +1,5 @@
 # robots.txt — TKBRANDNAME (B2B wholesale pre-owned luxury handbags)
-# Replace https://tkbrandname.github.io/ with the final domain once hosting is connected.
+# Replace https://tkbrandname.com/ with the final domain once hosting is connected.
 
 User-agent: *
 Allow: /
@@ -64,4 +64,4 @@ Allow: /
 User-agent: Twitterbot
 Allow: /
 
-Sitemap: https://tkbrandname.github.io/sitemap.xml
+Sitemap: https://tkbrandname.com/sitemap.xml
