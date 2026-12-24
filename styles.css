@@ -76,6 +76,50 @@ button,input,select,textarea{font:inherit;color:inherit}
 }
 .header-cta:active{transform:translateY(1px)}
 
+/* ---------- Header tools: language selector + Instagram DM ---------- */
+.header-tools{display:flex;align-items:center;gap:8px;flex:none}
+.lang-switch{position:relative}
+.lang-btn{
+  display:inline-flex;align-items:center;gap:5px;min-height:44px;padding:0 12px;
+  background:transparent;border:1px solid var(--line-strong);border-radius:999px;
+  font-family:var(--body);font-size:13px;font-weight:600;letter-spacing:.06em;
+  color:var(--charcoal);cursor:pointer;white-space:nowrap;
+  transition:background-color .18s ease,border-color .18s ease;
+}
+.lang-btn:hover{border-color:var(--gold-ink)}
+.lang-btn[aria-expanded="true"]{border-color:var(--gold-ink);background:rgba(198,163,95,.14)}
+.lang-btn svg{width:10px;height:10px;flex:none;transition:transform .18s ease}
+.lang-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
+.lang-menu{
+  position:absolute;top:calc(100% + 8px);right:0;z-index:60;min-width:190px;
+  background:var(--paper);border:1px solid var(--line-strong);border-radius:8px;
+  box-shadow:0 18px 40px rgba(27,24,21,.18);padding:6px;display:grid;gap:2px;
+}
+.lang-menu li{display:block}
+.lang-opt{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:14px;
+  min-height:44px;padding:0 12px;border:0;border-radius:6px;background:transparent;
+  font-family:var(--body);font-size:14px;line-height:1.3;color:var(--ink);cursor:pointer;text-align:left;
+}
+.lang-opt .lang-name{white-space:nowrap}
+.lang-opt .lang-code{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--gold-ink);flex:none}
+.lang-opt:hover,.lang-opt:focus-visible{background:var(--ivory-deep)}
+.lang-opt[aria-selected="true"]{background:var(--charcoal);color:var(--ivory)}
+.lang-opt[aria-selected="true"] .lang-code{color:var(--gold-soft)}
+
+@media (max-width:420px){
+  .header-inner{gap:8px}
+  .brand{gap:8px;min-width:0}
+  .brand-mark{width:28px;height:28px}
+  .brand-word{font-size:13px;letter-spacing:.08em;white-space:nowrap}
+  .header-tools{gap:6px}
+  .header-cta{padding:0 12px;font-size:12px;letter-spacing:.02em}
+  .lang-btn{padding:0 10px;font-size:12px}
+}
+@media (max-width:340px){
+  .brand-word{display:none}
+}
+
 /* ---------- Buttons ---------- */
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:10px;
