@@ -232,10 +232,10 @@ button,input,select,textarea{font:inherit;color:inherit}
 .sec-title{
   font-family:var(--display);font-weight:500;
   font-size:clamp(27px,6vw,40px);line-height:1.1;letter-spacing:.003em;
-  color:var(--charcoal);text-wrap:balance;
+  color:var(--charcoal);text-wrap:balance;word-break:keep-all;overflow-wrap:break-word;
 }
 .sec-title em{font-style:italic;color:var(--gold-ink)}
-.sec-lede{max-width:58ch;font-size:15px;line-height:1.65;color:var(--muted)}
+.sec-lede{max-width:58ch;font-size:15px;line-height:1.65;color:var(--muted);word-break:keep-all;overflow-wrap:break-word}
 
 /* ---------- Sourcing hub cards ---------- */
 .hub-grid{display:grid;gap:16px}
@@ -583,11 +583,25 @@ button.stock-inquire{cursor:pointer;font-family:inherit}
 .cmp-table .is-tk{background:rgba(198,163,95,.12);color:var(--ink);box-shadow:inset 1px 0 0 rgba(138,106,47,.42),inset -1px 0 0 rgba(138,106,47,.42)}
 .cmp-table thead .is-tk{background:#E7D7AE;color:var(--charcoal)}
 .cmp-note{margin-top:12px;font-size:12.5px;line-height:1.6;color:var(--muted);max-width:70ch}
-@media (max-width:819px){
-  .cmp-table{width:max(100%,560px)}
-  .cmp-table thead th:first-child,.cmp-table tbody th{position:static;box-shadow:none}
-}
+.cmp-m{display:none}
 @media (min-width:820px){
   .cmp-table{min-width:0;font-size:14px}
   .cmp-table th,.cmp-table td{padding:15px 16px}
+}
+/* Mobile: comparison rows become stacked cards (no horizontal scroll) */
+@media (max-width:768px){
+  .cmp-scroll{overflow:visible;border:0;border-radius:0;background:transparent}
+  .cmp-table{display:block;width:100%;min-width:0;font-size:14px}
+  .cmp-table thead{display:none}
+  .cmp-table tbody{display:grid;gap:12px}
+  .cmp-table tbody tr{display:block;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px 10px;box-shadow:0 1px 2px rgba(31,27,22,.05)}
+  .cmp-table tbody th{display:block;position:static;width:auto;min-width:0;padding:0 0 10px;margin:0 0 8px;background:transparent;box-shadow:none;border-bottom:1px solid var(--line);font-size:16px;font-weight:700;line-height:1.35;letter-spacing:0;color:var(--charcoal)}
+  .cmp-table tbody td{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:8px 0;border-top:0;font-size:13.5px;line-height:1.45;color:var(--muted);text-align:right}
+  .cmp-table tbody td + td{border-top:1px dashed var(--line)}
+  .cmp-m{display:block;flex:0 1 auto;max-width:44%;text-align:left;font-size:11.5px;font-weight:600;letter-spacing:.02em;color:var(--muted);line-height:1.35;word-break:keep-all;overflow-wrap:break-word}
+  .cmp-v{flex:1 1 0;min-width:0;text-align:right;word-break:keep-all;overflow-wrap:break-word}
+  .cmp-table tbody td.is-tk{background:rgba(198,163,95,.14);color:var(--ink);box-shadow:none;border-left:3px solid var(--gold);border-radius:8px;padding:10px 12px;margin:0 0 4px}
+  .cmp-table tbody td.is-tk .cmp-m{color:var(--gold-ink);font-weight:700}
+  .cmp-table tbody td.is-tk .cmp-v{font-weight:600;color:var(--charcoal)}
+  .cmp-note{margin-top:14px}
 }
