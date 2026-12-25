@@ -137,6 +137,9 @@ button,input,select,textarea{font:inherit;color:inherit}
 .btn-ig{width:100%;max-width:420px;background:var(--gold);color:#1B1509}
 .btn-ig:hover{background:var(--gold-soft)}
 .btn-ig svg{width:18px;height:18px;flex:none}
+.contact-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.contact-actions .btn{max-width:100%}
+.contact-actions .btn-ig{width:auto}
 .btn-ghost-ink{
   display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;
   border:1px solid var(--charcoal);border-radius:999px;background:transparent;color:var(--charcoal);
