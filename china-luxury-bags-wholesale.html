@@ -166,7 +166,8 @@
 }
 </script>
 
-<link rel="stylesheet" href="styles.css?v=20261225d">
+<link rel="stylesheet" href="styles.css?v=20261225e">
+<script src="catalog-embed.js?v=20261225a" defer></script>
 <style>
   /* Language page: numbered process steps */
   .steps{display:grid;gap:14px;margin-top:28px}
@@ -210,6 +211,7 @@
       <a href="#brands">品牌</a>
       <a href="#shipping">发货</a>
       <a href="#faq">常见问题</a>
+      <a href="#catalog">批发目录</a>
     </nav>
     <a class="header-cta" href="https://wa.me/821090997958?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E5%AF%B9%20TK%20BRAND%20NAME%20%E7%9A%84%E6%89%B9%E5%8F%91%E4%B8%9A%E5%8A%A1%E6%84%9F%E5%85%B4%E8%B6%A3%EF%BC%8C%E8%AF%B7%E5%8F%91%E9%80%81%E5%95%86%E5%93%81%E7%9B%AE%E5%BD%95%E5%92%8C%E5%BA%93%E5%AD%98%E6%83%85%E5%86%B5%E3%80%82" target="_blank" rel="noopener">WhatsApp</a>
   </div>
@@ -411,6 +413,92 @@
         </summary>
         <div class="faq-a">订单通过 <strong>DHL、FedEx 或 EMS</strong> 投保并全程跟踪发货，随附商业发票、装箱单及出口报关文件，用于商业清关。除另有书面约定外，付款方式为凭形式发票<strong>银行电汇（T/T）</strong>；付款到账后通常几个工作日内发货。</div>
       </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== PRIVATE WHOLESALE CATALOG (LOCKED) ============================== -->
+<!-- Buyer code gate. Checked in catalog-embed.js only; server-side protection is not implied. -->
+<section class="section" id="catalog">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title">私密<em>批发目录</em></h2>
+      <p class="sec-lede">商品图片、成色等级和款式详情仅对审核通过的 B2B 买家开放。</p>
+    </div>
+
+    <div class="catalog-shell">
+      <!-- Locked state -->
+      <div class="lock-panel" id="catalog-lock">
+        <svg class="lock-icon" viewBox="0 0 64 64" aria-hidden="true">
+          <rect x="14" y="28" width="36" height="28" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M22 28v-7a10 10 0 0 1 20 0v7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="32" cy="41" r="3.2" fill="currentColor"/>
+          <path d="M32 44v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <h3>仅限审核通过的 B2B 买家</h3>
+        <p class="lock-desc">请输入 TKBRANDNAME 通过 WhatsApp 或 Instagram DM 发送的买家访问码，即可查看 110 件库存目录。</p>
+
+        <form id="catalog-form" novalidate>
+          <div class="code-field">
+            <label for="catalog-code">买家访问码</label>
+            <div class="code-row">
+              <input id="catalog-code" name="catalog-code" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="输入访问码" aria-describedby="catalog-error">
+              <button class="btn btn-gold" type="submit">解锁</button>
+            </div>
+            <p class="code-error" id="catalog-error" role="alert" hidden></p>
+          </div>
+        </form>
+
+        <div class="lock-requests">
+          <a class="btn btn-wa lock-request" href="https://wa.me/821090997958?text=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%E5%AF%B9%20TK%20BRAND%20NAME%20%E6%89%B9%E5%8F%91%E4%B8%9A%E5%8A%A1%E6%84%9F%E5%85%B4%E8%B6%A3%E7%9A%84%20B2B%20%E4%B9%B0%E5%AE%B6%E3%80%82%E8%83%BD%E5%90%A6%E5%8F%91%E9%80%81%E7%A7%81%E5%AF%86%E6%89%B9%E5%8F%91%E7%9B%AE%E5%BD%95%E7%9A%84%E8%AE%BF%E9%97%AE%E7%A0%81%EF%BC%9F" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-1.9-1.2 7.2 7.2 0 0 1-1.3-1.6c-.1-.2 0-.4.1-.5l.4-.4.2-.4c.1-.1 0-.3 0-.4s-.6-1.4-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 3.9 3.5.5.2 1 .4 1.3.5.5.2 1 .1 1.4.1.4-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.4-.3z"/></svg>
+            <span>通过 WhatsApp 申请访问码</span>
+          </a>
+          <a class="btn btn-ig lock-request" href="https://www.instagram.com/tkbrandnamepromotionalaccount/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7">
+              <rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/>
+            </svg>
+            <span>通过 Instagram DM 申请访问码</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Unlocked state: labels are filled by catalog-embed.js -->
+      <div class="catalog-unlocked" id="catalog-unlocked" hidden>
+        <div class="catalog-bar">
+          <div>
+            <span class="catalog-live" id="catalog-live"></span>
+            <h3 id="catalog-unlocked-title" tabindex="-1"></h3>
+          </div>
+          <button class="btn-ghost-ink" id="catalog-lock-btn" type="button"></button>
+        </div>
+        <p class="catalog-note" id="catalog-note"></p>
+        <p class="cat-legend" id="catalog-legend"></p>
+        <div class="cat-tabs" id="cat-tabs" role="tablist"></div>
+        <p class="cat-status" id="cat-status" role="status" aria-live="polite"></p>
+        <div class="catalog-grid cat-grid" id="cat-grid" role="tabpanel"></div>
+        <p class="catalog-foot" id="catalog-foot"></p>
+      </div>
+
+      <!-- Static Inquire sheet (plain <a href> so mini-app links always open) -->
+      <div class="inq-backdrop" id="inq-modal" hidden role="dialog" aria-modal="true" aria-labelledby="inq-title">
+        <div class="inq-sheet">
+          <div class="inq-head">
+            <div>
+              <span class="inq-sku" id="inq-sku"></span>
+              <h4 class="inq-title" id="inq-title"></h4>
+            </div>
+            <button class="inq-close" id="inq-close" type="button" aria-label="关闭咨询窗口">×</button>
+          </div>
+          <p class="inq-meta" id="inq-meta"></p>
+          <textarea class="inq-msg" id="inq-msg" rows="3" readonly aria-label="待复制的咨询消息"></textarea>
+          <p class="inq-hint" id="inq-hint">复制下方消息，然后点击“打开 Instagram DM”并粘贴。</p>
+          <div class="inq-actions">
+            <button class="btn btn-outline-dark" id="inq-copy" type="button">复制消息</button>
+            <a class="btn btn-ig" id="inq-dm-link" href="https://www.instagram.com/tkbrandnamepromotionalaccount/" target="_blank" rel="noopener">打开 Instagram DM →</a>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>

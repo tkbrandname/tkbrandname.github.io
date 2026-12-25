@@ -605,3 +605,26 @@ button.stock-inquire{cursor:pointer;font-family:inherit}
   .cmp-table tbody td.is-tk .cmp-v{font-weight:600;color:var(--charcoal)}
   .cmp-note{margin-top:14px}
 }
+
+/* ---------- Country subpage private catalog: WhatsApp request + RTL ---------- */
+.catalog-shell{min-width:0}
+.btn-wa{background:#128C7E;color:#fff}
+.btn-wa:hover{background:#0f7468}
+.btn-wa svg{width:18px;height:18px;flex:none}
+.lock-requests{display:grid;gap:10px;width:100%;max-width:440px}
+.lock-requests .lock-request{width:100%;max-width:100%}
+.lock-requests .btn{gap:8px}
+@media (min-width:560px){
+  .lock-requests{grid-template-columns:1fr 1fr}
+  .lock-requests .btn{padding:0 14px;font-size:14px}
+}
+.sec-head .sec-lede + .sec-lede{margin-top:-2px}
+[dir="rtl"] #catalog-form{text-align:right}
+[dir="rtl"] .code-field label,[dir="rtl"] .catalog-live,[dir="rtl"] .stock-brand,
+[dir="rtl"] .stock-grade,[dir="rtl"] .cat-tab,[dir="rtl"] .lock-desc{letter-spacing:0;text-transform:none}
+[dir="rtl"] .lock-panel h3,[dir="rtl"] .catalog-bar h3,[dir="rtl"] .stock-name,[dir="rtl"] .inq-title{
+  font-family:"Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif;
+}
+[dir="rtl"] .stock-inquire{margin:-4px 0 -4px -4px}
+[dir="rtl"] .inq-close{margin:-8px 0 0 -8px}
+[dir="rtl"] .inq-actions .btn-ig{direction:ltr}
