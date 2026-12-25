@@ -1411,7 +1411,7 @@ TK_I18N_DICT.cn = {
         <span class="hub-label" data-i18n="hub.kr.label">Korea · Seoul</span>
         <h3 data-i18n="hub.kr.title">Korea Sourcing Hub</h3>
         <p class="hub-desc" data-i18n="hub.kr.desc">Direct buying from Korea's domestic pre-owned market — deepest in MCM, Louis Vuitton, Chanel and Gucci.</p>
-        <a class="hub-link" href="/korea-wholesale" data-hub="korea" aria-expanded="false" aria-controls="korea-detail">
+        <a class="hub-link" href="/korea-luxury-bags-wholesale" data-hub="korea" aria-expanded="false" aria-controls="korea-detail">
           <span data-i18n="hub.kr.link">Korea wholesale</span>
           <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5L13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
@@ -1421,7 +1421,7 @@ TK_I18N_DICT.cn = {
         <span class="hub-label" data-i18n="hub.th.label">Thailand · Chiang Mai</span>
         <h3 data-i18n="hub.th.title">Thailand Export Hub</h3>
         <p class="hub-desc" data-i18n="hub.th.desc">Local Thailand office in Chiang Mai — receiving weekly air shipments from our Seoul headquarters for Thai buyers and resellers.</p>
-        <a class="hub-link" href="/thailand-wholesale" data-hub="thailand" aria-expanded="false" aria-controls="thailand-detail">
+        <a class="hub-link" href="/thailand-luxury-bags-wholesale" data-hub="thailand" aria-expanded="false" aria-controls="thailand-detail">
           <span data-i18n="hub.th.link">Thailand wholesale</span>
           <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5L13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
@@ -1433,7 +1433,7 @@ TK_I18N_DICT.cn = {
     <div class="hub-detail" id="korea-detail" hidden>
       <div class="hub-detail-head">
         <h3 data-i18n="hd.kr.title">Korea Sourcing Hub — buyer brief</h3>
-        <a class="hub-detail-link" href="/korea-wholesale" data-hub-page="korea"><span data-i18n="hd.kr.open">Open the Korea page</span>
+        <a class="hub-detail-link" href="/korea-luxury-bags-wholesale" data-hub-page="korea"><span data-i18n="hd.kr.open">Open the Korea page</span>
           <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M2 8h11M9 3.5L13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
       </div>
@@ -1453,7 +1453,7 @@ TK_I18N_DICT.cn = {
     <div class="hub-detail" id="thailand-detail" hidden>
       <div class="hub-detail-head">
         <h3 data-i18n="hd.th.title">Thailand Export Hub — buyer brief</h3>
-        <a class="hub-detail-link" href="/thailand-wholesale" data-hub-page="thailand"><span data-i18n="hd.th.open">Open the Thailand page</span>
+        <a class="hub-detail-link" href="/thailand-luxury-bags-wholesale" data-hub-page="thailand"><span data-i18n="hd.th.open">Open the Thailand page</span>
           <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M2 8h11M9 3.5L13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
       </div>
@@ -1695,8 +1695,8 @@ TK_I18N_DICT.cn = {
     </div>
     <p class="footer-tag" data-i18n="footer.tag">Pre-owned luxury handbags — wholesale from Korea, exported worldwide.</p>
     <nav class="footer-links" aria-label="Footer">
-      <a href="/korea-wholesale" data-hub-page="korea" data-i18n="footer.kr">Korea wholesale</a>
-      <a href="/thailand-wholesale" data-hub-page="thailand" data-i18n="footer.th">Thailand wholesale</a>
+      <a href="/korea-luxury-bags-wholesale" data-hub-page="korea" data-i18n="footer.kr">Korea wholesale</a>
+      <a href="/thailand-luxury-bags-wholesale" data-hub-page="thailand" data-i18n="footer.th">Thailand wholesale</a>
       <a href="#brands" data-i18n="footer.brands">Brands</a>
       <a href="#faq" data-i18n="footer.faq">FAQ</a>
       <a href="https://www.instagram.com/tkbrandnamepromotionalaccount/" target="_blank" rel="noopener" data-i18n="footer.ig">Instagram DM</a>
@@ -2145,14 +2145,14 @@ TK_I18N_DICT.cn = {
      opens the inline hub brief on this page instead. -->
 <script>
 (function () {
-  var PAGES = { korea: '/korea-wholesale', thailand: '/thailand-wholesale' };
+  var PAGES = { korea: '/korea-luxury-bags-wholesale', thailand: '/thailand-luxury-bags-wholesale' };
   var links = document.querySelectorAll('[data-hub], [data-hub-page]');
   if (!links.length) return;
 
   function reachable(url, hub, cb) {
     var done = false;
     function finish(ok) { if (!done) { done = true; cb(ok); } }
-    var marker = 'data-page="' + hub + '-wholesale"';
+    var marker = 'data-page="' + hub + '-luxury-bags-wholesale"';
     try {
       var timer = setTimeout(function () { finish(false); }, 900);
       fetch(url, { method: 'GET' }).then(function (r) {
