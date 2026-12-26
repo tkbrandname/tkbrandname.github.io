@@ -178,7 +178,7 @@
     "cat.live": "잠금 해제 · 실시간 재고",
     "cat.heading": "도매 재고 카탈로그",
     "cat.lockBtn": "카탈로그 잠금",
-    "cat.note": "5개 브랜드 재고를 정기적으로 업데이트합니다. 브랜드로 필터링한 뒤 원하는 상품의 <strong>문의</strong>를 눌러 인스타그램 DM으로 SKU를 보내 주세요.",
+    "cat.note": "5개 브랜드 재고를 정기적으로 업데이트합니다. 브랜드로 필터링한 뒤 원하는 상품의 <strong>문의</strong>를 눌러 WhatsApp 또는 인스타그램 DM으로 SKU를 보내 주세요.",
     "cat.legend": "<b>S등급</b> — 새것 같은 상태 · <b>A등급</b> — 양호한 상태 · <b>B등급</b> — 사용감 있음",
     "cat.tabsAria": "브랜드별 카탈로그 필터",
     "cat.gridAria": "재고 상품",
