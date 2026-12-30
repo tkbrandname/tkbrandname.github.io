@@ -197,6 +197,20 @@
 
 <link rel="stylesheet" href="styles.css?v=20261225e">
 
+<style>
+  /* 2026-12-30: brand & topic guide chips */
+  .guide-links{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+  .guide-links-title{display:block;margin-bottom:10px;font-family:var(--display);font-style:italic;font-size:15px;color:var(--gold-ink)}
+  .link-grid{display:flex;flex-wrap:wrap;gap:8px}
+  .link-grid li{display:block}
+  .link-grid a{
+    display:inline-flex;align-items:center;min-height:36px;padding:0 14px;
+    border:1px solid var(--line-strong);border-radius:999px;background:var(--paper);
+    font-size:13.5px;font-weight:600;color:var(--charcoal);text-decoration:none;letter-spacing:.01em;
+  }
+  .link-grid a:hover{border-color:var(--gold);color:var(--gold-ink)}
+</style>
+
 <!-- ============================== BUILT-IN 7-LANGUAGE I18N ============================== -->
 <!-- Self-contained dictionary (no external API or CDN). Default language: EN. -->
 <script>
@@ -1838,6 +1852,20 @@ TK_I18N_DICT.cn = {
       <li><span class="brand-name">Prada</span><span class="brand-line" data-i18n="brand.prada">Galleria, Saffiano, Re-Nylon leather goods</span></li>
       <li><span class="brand-name" data-i18n="brand.moreName">More houses</span><span class="brand-line" data-i18n="brand.more">Dior Lady Dior &amp; Book Tote, Celine Triomphe, Fendi Peekaboo, Bottega Veneta, Loewe and others on request</span></li>
     </ul>
+
+    <!-- Brand & topic guide pages (added 2026-12-30) -->
+    <div class="guide-links" aria-label="Brand and topic guides">
+      <span class="guide-links-title">Brand &amp; topic guides</span>
+      <ul class="link-grid">
+        <li><a href="/louis-vuitton-wholesale">Louis Vuitton wholesale</a></li>
+        <li><a href="/mcm-wholesale">MCM wholesale</a></li>
+        <li><a href="/chanel-wholesale">Chanel wholesale</a></li>
+        <li><a href="/gucci-wholesale">Gucci wholesale</a></li>
+        <li><a href="/saint-laurent-wholesale">Saint Laurent wholesale</a></li>
+        <li><a href="/authentication-guide">Authentication guide</a></li>
+        <li><a href="/shipping-guide">Shipping &amp; payment guide</a></li>
+      </ul>
+    </div>
 
     <!-- ============================== PRIVATE STOCK CATALOG (LOCKED) ============================== -->
     <!--
