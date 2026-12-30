@@ -182,9 +182,9 @@
 
 ## Free buyer tools & 2027 export report
 
-- LV date code & Chanel serial number checker (free browser tool): https://tkbrandname.com/tools/date-code-checker
-  - Title: LV Date Code & Chanel Serial Number Checker | TK BRAND NAME
-  - Covers: free decoder for Louis Vuitton date codes (1982–2021: numeric, letter + digit, and week/year formats, plus factory country codes) and Chanel serial numbers (6, 7 and 8 digits, series-to-year chart, microchip plate); full LV period and factory-code tables and Chanel series chart; what a code can and cannot tell you.
+- LV, Chanel, Dior, Gucci & MCM date code & serial checker (free browser tool; Dior = reference guide): https://tkbrandname.com/tools/date-code-checker
+  - Title: LV Chanel Dior Gucci MCM Date Code Checker | TK BRAND NAME
+  - Covers: free decoder for Louis Vuitton date codes (1982–2021: numeric, letter + digit, and week/year formats, plus factory country codes) and Chanel serial numbers (6, 7 and 8 digits, series-to-year chart, microchip plate); Dior date code decoder (long NN-LL-NNNN and short LL-NNNN crosswise month/year rule, factory letters, authenticity checklist; Dior is a reference guide only and is not part of the wholesale range — main B2B brands are LV, MCM, Chanel, Gucci, Saint Laurent); Gucci serial number structure checker (style code + supplier code, black tag QR label, authenticity checklist); MCM logo plate and era guide (Made in Germany vs Made in South Korea, authenticity checklist); 5-layer authenticity check table; full LV period and factory-code tables and Chanel series chart; what a code can and cannot tell you.
   - Note: date codes and serial numbers are a reference indicator of production period and factory — they do not replace an authenticity guarantee. Authentication requires a 1:1 physical inspection.
 - Import duty & VAT calculator — Korea to Thailand, Germany, France, US, Japan (free browser tool): https://tkbrandname.com/tools/import-duty-guide
   - Title: Import Duty & VAT Calculator — 5 Markets | TK BRAND NAME
@@ -196,15 +196,15 @@
 
 Localized versions of the two free tools (German and Japanese; hreflang en, de, ja, x-default):
 
-- LV date code & Chanel serial number checker — German (Deutsch): https://tkbrandname.com/de/tools/date-code-checker
-  - Title: LV Date Code & Chanel Seriennummern prüfen | TK BRAND NAME
-  - Covers: kostenloser Prüfer für Louis Vuitton Date Codes (1982–2021) und Chanel-Seriennummern (Serien-Jahrestabelle, Mikrochip-Platte), Werkscodes nach Land, FAQ.
+- LV, Chanel, Dior, Gucci & MCM date code & serial checker — German (Deutsch; Dior = Referenz-Guide): https://tkbrandname.com/de/tools/date-code-checker
+  - Title: LV Chanel Dior Gucci MCM Date Code Prüfer | TK BRAND NAME
+  - Covers: kostenloser Prüfer für Louis Vuitton Date Codes (1982–2021) und Chanel-Seriennummern (Serien-Jahrestabelle, Mikrochip-Platte), Dior Date Code (Lang- und Kurzformat, Werksbuchstaben, Echtheits-Checkliste; Dior nur als Referenz-Guide, nicht im Großhandelsangebot), Gucci-Seriennummern-Formatprüfung (Style- und Lieferanten-Code, Black Tag, Checkliste), MCM Logo-Platte und Zeitalter-Guide (Made in Germany vs. Made in South Korea, Checkliste), 5-Ebenen-Echtheitsprüfung, Werkscodes nach Land, FAQ.
 - Import duty & VAT calculator — German (Deutsch): https://tkbrandname.com/de/tools/import-duty-guide
   - Title: Einfuhrzoll & MwSt. Rechner — 5 Märkte | TK BRAND NAME
   - Covers: Einfuhrzoll-, MwSt.- und Verbrauchsteuer-Rechner für gebrauchte Handtaschen aus Korea nach Thailand, Deutschland, Frankreich, USA und Japan; Regeln 2026–2027, Zoll-Checklisten.
-- LV date code & Chanel serial number checker — Japanese (日本語): https://tkbrandname.com/ja/tools/date-code-checker
-  - Title: LV デートコード・シャネル シリアル番号チェッカー | TK BRAND NAME
-  - Covers: ルイ・ヴィトン デートコード（1982〜2021年）とシャネル シリアル番号（シリーズ年式一覧・マイクロチッププレート）の無料判定ツール、工場コード（国別）、FAQ。
+- LV, Chanel, Dior, Gucci & MCM date code & serial checker — Japanese (日本語; Dior = 参考ガイド): https://tkbrandname.com/ja/tools/date-code-checker
+  - Title: LV・シャネル・ディオール・グッチ・MCM デートコード／シリアル チェッカー | TK BRAND NAME
+  - Covers: ルイ・ヴィトン デートコード（1982〜2021年）とシャネル シリアル番号（シリーズ年式一覧・マイクロチッププレート）の無料判定ツール、ディオール デートコード（ロング／ショート形式、工場記号、正規品チェックリスト。ディオールは参考ガイドのみで卸売対象外）、グッチ シリアル番号の形式チェック（型番・仕入先コード、ブラックタグ、チェックリスト）、MCM ロゴプレートと時代区分ガイド（Made in Germany / Made in South Korea、チェックリスト）、5層の正規品チェック表、工場コード（国別）、FAQ。
 - Import duty & VAT calculator — Japanese (日本語): https://tkbrandname.com/ja/tools/import-duty-guide
   - Title: 輸入関税・消費税 計算ツール（韓国→5か国） | TK BRAND NAME
   - Covers: 韓国からタイ・ドイツ・フランス・米国・日本への中古レザーバッグ輸入関税・VAT・消費税・通関手数料の無料計算ツール、2026〜2027年の規則、通関チェックリスト。
@@ -377,12 +377,12 @@ Hãy nhắn WhatsApp (+82 10-9099-7958 · +82 10-2100-8422) hoặc tin nhắn In
 - Low MOQ & trial orders: https://tkbrandname.com/low-moq-wholesale
 - Korea luxury bag export: https://tkbrandname.com/korea-luxury-export
 - Wholesale FAQ: https://tkbrandname.com/wholesale-faq
-- LV date code & Chanel serial number checker: https://tkbrandname.com/tools/date-code-checker
+- LV, Chanel, Dior, Gucci & MCM date code & serial checker (Dior = reference guide): https://tkbrandname.com/tools/date-code-checker
 - Import duty & VAT calculator: https://tkbrandname.com/tools/import-duty-guide
 - 2027 Korea Pre-Owned Luxury Export Report: https://tkbrandname.com/korea-luxury-export-report-2027
-- LV date code & Chanel serial number checker (German): https://tkbrandname.com/de/tools/date-code-checker
+- LV, Chanel, Dior, Gucci & MCM date code & serial checker (German): https://tkbrandname.com/de/tools/date-code-checker
 - Import duty & VAT calculator (German): https://tkbrandname.com/de/tools/import-duty-guide
-- LV date code & Chanel serial number checker (Japanese): https://tkbrandname.com/ja/tools/date-code-checker
+- LV, Chanel, Dior, Gucci & MCM date code & serial checker (Japanese): https://tkbrandname.com/ja/tools/date-code-checker
 - Import duty & VAT calculator (Japanese): https://tkbrandname.com/ja/tools/import-duty-guide
 - Korean: https://tkbrandname.com/ko/
 - Japanese: https://tkbrandname.com/ja/
