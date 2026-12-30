@@ -20,6 +20,10 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="TKBRANDNAME">
 <link rel="canonical" href="https://tkbrandname.com/tools/import-duty-guide">
+<link rel="alternate" hreflang="en" href="https://tkbrandname.com/tools/import-duty-guide">
+<link rel="alternate" hreflang="de" href="https://tkbrandname.com/de/tools/import-duty-guide">
+<link rel="alternate" hreflang="ja" href="https://tkbrandname.com/ja/tools/import-duty-guide">
+<link rel="alternate" hreflang="x-default" href="https://tkbrandname.com/tools/import-duty-guide">
 
 <!-- Open Graph / link preview -->
 <meta property="og:type" content="website">
@@ -238,6 +242,12 @@
   .link-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
   .link-row a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--line-strong);border-radius:999px;background:var(--paper);font-size:13.5px;font-weight:600;color:var(--charcoal);text-decoration:none}
   .link-row a:hover{border-color:var(--gold);color:var(--gold-ink)}
+
+  /* 2026-12-30: language switcher (en / de / ja) */
+  .lang-switch{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:14px 0 0 6px;position:static}
+  .lang-switch a,.lang-switch .lang-cur{display:inline-flex;align-items:center;min-height:30px;padding:0 9px;border:1px solid var(--line-strong);border-radius:999px;font-size:12px;font-weight:600;color:var(--charcoal);text-decoration:none;letter-spacing:.01em}
+  .lang-switch a:hover{border-color:var(--gold);color:var(--gold-ink)}
+  .lang-switch .lang-cur{background:var(--charcoal);border-color:var(--charcoal);color:var(--ivory)}
 </style>
 
 <!-- Microsoft Clarity (free) -->
@@ -281,6 +291,14 @@
     <a href="/wholesale-guide">Wholesale Guide</a>
     <span aria-hidden="true">/</span>
     <span aria-current="page">Import Duty &amp; VAT Calculator</span>
+  </nav>
+</div>
+
+<div class="wrap">
+  <nav class="lang-switch" aria-label="Language">
+    <span class="lang-cur" aria-current="page">English</span>
+    <a href="/de/tools/import-duty-guide" hreflang="de" lang="de">Deutsch</a>
+    <a href="/ja/tools/import-duty-guide" hreflang="ja" lang="ja">日本語</a>
   </nav>
 </div>
 
