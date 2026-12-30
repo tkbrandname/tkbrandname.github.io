@@ -194,7 +194,7 @@
   - Title: 2027 Korea Pre-Owned Luxury Export Report | TK BRAND NAME
   - Covers: five core brands (Louis Vuitton, MCM, Chanel, Gucci, Saint Laurent), 1:1 inspection in Seoul and S/A/B grading, demand map (Chiang Mai and Southeast Asia, Germany and France, United States, Japan), 2026–2027 customs changes, DHL/FedEx/EMS comparison and export documents, third-party authentication option, 2027 outlook, ordering process, methodology and sources.
 
-Localized versions of the two free tools (German and Japanese; hreflang en, de, ja, x-default):
+Localized versions of the free tools (German, Japanese, Simplified Chinese and Thai; hreflang en, de, ja, zh-Hans, th, x-default):
 
 - LV, Chanel, Dior, Gucci & MCM date code & serial checker — German (Deutsch; Dior = Referenz-Guide): https://tkbrandname.com/de/tools/date-code-checker
   - Title: LV Chanel Dior Gucci MCM Date Code Prüfer | TK BRAND NAME
@@ -208,6 +208,12 @@ Localized versions of the two free tools (German and Japanese; hreflang en, de, 
 - Import duty & VAT calculator — Japanese (日本語): https://tkbrandname.com/ja/tools/import-duty-guide
   - Title: 輸入関税・消費税 計算ツール（韓国→5か国） | TK BRAND NAME
   - Covers: 韓国からタイ・ドイツ・フランス・米国・日本への中古レザーバッグ輸入関税・VAT・消費税・通関手数料の無料計算ツール、2026〜2027年の規則、通関チェックリスト。
+- LV, Chanel, Dior, Gucci & MCM date code & serial checker — Simplified Chinese (简体中文; Dior = 参考指南): https://tkbrandname.com/zh/tools/date-code-checker
+  - Title: LV·Chanel·Dior·Gucci·MCM 日期码查询器 | TK BRAND NAME
+  - Covers: 免费查询 Louis Vuitton 日期码（1982–2021）与 Chanel 序列号（系列年份表、微芯片金属牌）、Dior 日期码（长/短格式、工厂字母、正品核对清单；Dior 仅为参考指南，不属于批发范围）、Gucci 序列号格式检查（款式代码 + 供应代码、black tag、核对清单）、MCM 金属牌与年代指南（Made in Germany vs Made in South Korea、核对清单）、5 层正品核验表、工厂代码（按国家）、常见问题。
+- LV, Chanel, Dior, Gucci & MCM date code & serial checker — Thai (ไทย; Dior = คู่มืออ้างอิง): https://tkbrandname.com/th/tools/date-code-checker
+  - Title: ตรวจเดตโค้ด LV Chanel Dior Gucci MCM | TK BRAND NAME
+  - Covers: เครื่องมือฟรีตรวจเดตโค้ด Louis Vuitton (1982–2021) และหมายเลขซีเรียล Chanel (ตารางซีรีส์-ปี, แผ่นไมโครชิป), เดตโค้ด Dior (แบบยาว/สั้น, ตัวอักษรโรงงาน, เช็กลิสต์ของแท้; Dior เป็นคู่มืออ้างอิงเท่านั้น), ตรวจรูปแบบหมายเลขซีเรียล Gucci (รหัสรุ่น + รหัสผู้จัดหา, black tag, เช็กลิสต์), แผ่นโลโก้ MCM และคู่มือยุคสมัย (Made in Germany vs Made in South Korea, เช็กลิสต์), ตารางตรวจสอบของแท้ 5 ชั้น, รหัสโรงงานตามประเทศ, คำถามที่พบบ่อย
 
 ## Language pages (6 languages × 12 topics)
 
@@ -384,6 +390,8 @@ Hãy nhắn WhatsApp (+82 10-9099-7958 · +82 10-2100-8422) hoặc tin nhắn In
 - Import duty & VAT calculator (German): https://tkbrandname.com/de/tools/import-duty-guide
 - LV, Chanel, Dior, Gucci & MCM date code & serial checker (Japanese): https://tkbrandname.com/ja/tools/date-code-checker
 - Import duty & VAT calculator (Japanese): https://tkbrandname.com/ja/tools/import-duty-guide
+- LV, Chanel, Dior, Gucci & MCM date code & serial checker (Simplified Chinese): https://tkbrandname.com/zh/tools/date-code-checker
+- LV, Chanel, Dior, Gucci & MCM date code & serial checker (Thai): https://tkbrandname.com/th/tools/date-code-checker
 - Korean: https://tkbrandname.com/ko/
 - Japanese: https://tkbrandname.com/ja/
 - German: https://tkbrandname.com/de/

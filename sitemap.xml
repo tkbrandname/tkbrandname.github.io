@@ -128,7 +128,7 @@
   </url>
   <url>
     <loc>https://tkbrandname.com/tools/date-code-checker</loc>
-    <lastmod>2026-12-31T00:50:00+09:00</lastmod>
+    <lastmod>2026-12-31T01:40:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -290,7 +290,7 @@
   </url>
   <url>
     <loc>https://tkbrandname.com/ja/tools/date-code-checker</loc>
-    <lastmod>2026-12-31T00:50:00+09:00</lastmod>
+    <lastmod>2026-12-31T01:40:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -374,7 +374,7 @@
   </url>
   <url>
     <loc>https://tkbrandname.com/de/tools/date-code-checker</loc>
-    <lastmod>2026-12-31T00:50:00+09:00</lastmod>
+    <lastmod>2026-12-31T01:40:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -458,7 +458,7 @@
   </url>
   <url>
     <loc>https://tkbrandname.com/th/</loc>
-    <lastmod>2026-12-31T00:02:34+09:00</lastmod>
+    <lastmod>2026-12-31T01:40:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -529,8 +529,14 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://tkbrandname.com/th/tools/date-code-checker</loc>
+    <lastmod>2026-12-31T01:40:00+09:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://tkbrandname.com/zh/</loc>
-    <lastmod>2026-12-31T00:02:34+09:00</lastmod>
+    <lastmod>2026-12-31T01:40:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -599,5 +605,11 @@
     <lastmod>2026-12-31T00:02:34+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tkbrandname.com/zh/tools/date-code-checker</loc>
+    <lastmod>2026-12-31T01:40:00+09:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
