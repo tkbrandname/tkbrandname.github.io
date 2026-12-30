@@ -170,6 +170,27 @@
   - Title: Wholesale Shipping, Customs and Payment — from Seoul Worldwide (TK BRAND NAME)
   - Covers: dispatch from Seoul by insured, tracked DHL, FedEx or EMS; packing, insurance and tracking; commercial invoice and packing list for formal customs clearance (EU and Germany: gift-style parcels are frequently stopped, re-assessed or returned); import duties and VAT are the buyer's responsibility; proforma invoice and bank transfer (T/T) payment flow; FAQ
 
+- Low MOQ & trial orders: https://tkbrandname.com/low-moq-wholesale
+  - Title: Low MOQ Wholesale — Trial Orders Welcome (TK BRAND NAME)
+  - Covers: no single fixed MOQ — the minimum is agreed per buyer and brand mix; trial orders for first-time buyers; mixed-brand orders (Louis Vuitton, MCM, Chanel, Gucci, Saint Laurent) on one proforma invoice and one insured shipment; proforma invoice and T/T payment flow; FAQ
+- Korea luxury bag export: https://tkbrandname.com/korea-luxury-export
+  - Title: Korea Luxury Bag Export — Seoul Headquarters to Worldwide Buyers (TK BRAND NAME)
+  - Covers: Seoul headquarters sourcing and 1:1 inspection; Chiang Mai local office and key export market (not a sourcing hub); DHL, FedEx or EMS insured and tracked dispatch; commercial invoice and packing list for formal customs clearance (EU/Germany: gift-style parcels are stopped or returned); import duties and VAT are the buyer's responsibility; main export markets; FAQ
+- Wholesale FAQ: https://tkbrandname.com/wholesale-faq
+  - Title: Wholesale FAQ — 12 Questions B2B Buyers Ask Most (TK BRAND NAME)
+  - Covers: authenticity and 1:1 inspection; S/A/B grades; MOQ and trial orders; brands carried; private catalog and prices; proforma invoice and T/T payment; shipping, insurance and tracking; customs documents and duties; export countries; third-party authentication certificate; flaws and unresolved doubts; contact and reply times
+
+## Language pages (6 languages × 12 topics)
+
+The 12 core topics — home, wholesale-guide, wholesale-faq, low-moq-wholesale, korea-luxury-export, authentication-guide, shipping-guide, louis-vuitton-wholesale, mcm-wholesale, chanel-wholesale, gucci-wholesale and saint-laurent-wholesale — each have localized versions in Korean (/ko/), Japanese (/ja/), German (/de/), French (/fr/), Thai (/th/) and Simplified Chinese (/zh/), cross-linked with hreflang (en, ko, ja, de, fr, th, zh-Hans, x-default). Each localized page carries its own title, meta description, H1, lead, key summary, S/A/B grade table, CTA, FAQ and inLanguage.
+
+- Korean hub (한국어): https://tkbrandname.com/ko/ — e.g. https://tkbrandname.com/ko/louis-vuitton-wholesale · https://tkbrandname.com/ko/low-moq-wholesale · https://tkbrandname.com/ko/wholesale-faq
+- Japanese hub (日本語): https://tkbrandname.com/ja/ — e.g. https://tkbrandname.com/ja/chanel-wholesale · https://tkbrandname.com/ja/korea-luxury-export
+- German hub (Deutsch): https://tkbrandname.com/de/ — e.g. https://tkbrandname.com/de/mcm-wholesale · https://tkbrandname.com/de/authentication-guide
+- French hub (Français): https://tkbrandname.com/fr/ — e.g. https://tkbrandname.com/fr/gucci-wholesale · https://tkbrandname.com/fr/shipping-guide
+- Thai hub (ไทย): https://tkbrandname.com/th/ — e.g. https://tkbrandname.com/th/saint-laurent-wholesale · https://tkbrandname.com/th/wholesale-guide
+- Simplified Chinese hub (简体中文): https://tkbrandname.com/zh/ — e.g. https://tkbrandname.com/zh/low-moq-wholesale · https://tkbrandname.com/zh/louis-vuitton-wholesale
+
 ## Brands handled
 
 Louis Vuitton, Chanel, Gucci, Saint Laurent (YSL), MCM, Prada, plus Dior, Celine, Fendi, Bottega Veneta, Loewe and other luxury houses on request.
@@ -324,6 +345,15 @@ Hãy nhắn WhatsApp (+82 10-9099-7958 · +82 10-2100-8422) hoặc tin nhắn In
 - Saint Laurent (YSL) wholesale: https://tkbrandname.com/saint-laurent-wholesale
 - Authentication guide: https://tkbrandname.com/authentication-guide
 - Shipping, customs and payment guide: https://tkbrandname.com/shipping-guide
+- Low MOQ & trial orders: https://tkbrandname.com/low-moq-wholesale
+- Korea luxury bag export: https://tkbrandname.com/korea-luxury-export
+- Wholesale FAQ: https://tkbrandname.com/wholesale-faq
+- Korean: https://tkbrandname.com/ko/
+- Japanese: https://tkbrandname.com/ja/
+- German: https://tkbrandname.com/de/
+- French: https://tkbrandname.com/fr/
+- Thai: https://tkbrandname.com/th/
+- Simplified Chinese: https://tkbrandname.com/zh/
 - Sitemap: https://tkbrandname.com/sitemap.xml
 
 - Facebook Store (5,600+ followers): https://www.facebook.com/people/TK-brand-name/100093717761355/

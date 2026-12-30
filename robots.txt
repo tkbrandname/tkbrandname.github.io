@@ -4,6 +4,14 @@
 User-agent: *
 Allow: /
 
+# Language folders (6-language matrix, added 2026-12-30)
+Allow: /ko/
+Allow: /ja/
+Allow: /de/
+Allow: /fr/
+Allow: /th/
+Allow: /zh/
+
 # Major search engines
 User-agent: Googlebot
 Allow: /
