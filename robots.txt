@@ -12,6 +12,9 @@ Allow: /fr/
 Allow: /th/
 Allow: /zh/
 
+# Free buyer tools (added 2026-12-30)
+Allow: /tools/
+
 # Major search engines
 User-agent: Googlebot
 Allow: /

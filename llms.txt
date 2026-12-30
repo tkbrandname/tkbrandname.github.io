@@ -180,6 +180,20 @@
   - Title: Wholesale FAQ — 12 Questions B2B Buyers Ask Most (TK BRAND NAME)
   - Covers: authenticity and 1:1 inspection; S/A/B grades; MOQ and trial orders; brands carried; private catalog and prices; proforma invoice and T/T payment; shipping, insurance and tracking; customs documents and duties; export countries; third-party authentication certificate; flaws and unresolved doubts; contact and reply times
 
+## Free buyer tools & 2027 export report
+
+- LV date code & Chanel serial number checker (free browser tool): https://tkbrandname.com/tools/date-code-checker
+  - Title: LV Date Code & Chanel Serial Number Checker | TK BRAND NAME
+  - Covers: free decoder for Louis Vuitton date codes (1982–2021: numeric, letter + digit, and week/year formats, plus factory country codes) and Chanel serial numbers (6, 7 and 8 digits, series-to-year chart, microchip plate); full LV period and factory-code tables and Chanel series chart; what a code can and cannot tell you.
+  - Note: date codes and serial numbers are a reference indicator of production period and factory — they do not replace an authenticity guarantee. Authentication requires a 1:1 physical inspection.
+- Import duty & VAT calculator — Korea to Thailand, Germany, France, US, Japan (free browser tool): https://tkbrandname.com/tools/import-duty-guide
+  - Title: Import Duty & VAT Calculator — 5 Markets | TK BRAND NAME
+  - Covers: free import duty and VAT calculator for pre-owned handbags shipped from Korea to Thailand, Germany, France, the United States and Japan — estimated landed cost, duty, VAT, clearance and handling fees, country rule notes and customs checklists; 2026–2027 rules including Thailand's 1 Jan 2027 change for express and postal parcels up to THB 40,000, EU leather handbag duty (CN 4202 21 00 90) and the €150 / €2 parcel rules, the US $800 de minimis suspension with 12.5% total duty for Korean-origin bags, and Japan's 8% WTO duty plus 10% consumption tax.
+  - Note: estimates for planning only — confirm rates and fees with local customs or a customs broker.
+- 2027 Korea Pre-Owned Luxury Export Report (English article): https://tkbrandname.com/korea-luxury-export-report-2027
+  - Title: 2027 Korea Pre-Owned Luxury Export Report | TK BRAND NAME
+  - Covers: five core brands (Louis Vuitton, MCM, Chanel, Gucci, Saint Laurent), 1:1 inspection in Seoul and S/A/B grading, demand map (Chiang Mai and Southeast Asia, Germany and France, United States, Japan), 2026–2027 customs changes, DHL/FedEx/EMS comparison and export documents, third-party authentication option, 2027 outlook, ordering process, methodology and sources.
+
 ## Language pages (6 languages × 12 topics)
 
 The 12 core topics — home, wholesale-guide, wholesale-faq, low-moq-wholesale, korea-luxury-export, authentication-guide, shipping-guide, louis-vuitton-wholesale, mcm-wholesale, chanel-wholesale, gucci-wholesale and saint-laurent-wholesale — each have localized versions in Korean (/ko/), Japanese (/ja/), German (/de/), French (/fr/), Thai (/th/) and Simplified Chinese (/zh/), cross-linked with hreflang (en, ko, ja, de, fr, th, zh-Hans, x-default). Each localized page carries its own title, meta description, H1, lead, key summary, S/A/B grade table, CTA, FAQ and inLanguage.
@@ -348,6 +362,9 @@ Hãy nhắn WhatsApp (+82 10-9099-7958 · +82 10-2100-8422) hoặc tin nhắn In
 - Low MOQ & trial orders: https://tkbrandname.com/low-moq-wholesale
 - Korea luxury bag export: https://tkbrandname.com/korea-luxury-export
 - Wholesale FAQ: https://tkbrandname.com/wholesale-faq
+- LV date code & Chanel serial number checker: https://tkbrandname.com/tools/date-code-checker
+- Import duty & VAT calculator: https://tkbrandname.com/tools/import-duty-guide
+- 2027 Korea Pre-Owned Luxury Export Report: https://tkbrandname.com/korea-luxury-export-report-2027
 - Korean: https://tkbrandname.com/ko/
 - Japanese: https://tkbrandname.com/ja/
 - German: https://tkbrandname.com/de/
