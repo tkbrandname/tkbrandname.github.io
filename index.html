@@ -208,6 +208,25 @@
     font-size:13.5px;font-weight:600;color:var(--charcoal);text-decoration:none;letter-spacing:.01em;
   }
   .link-grid a:hover{border-color:var(--gold);color:var(--gold-ink)}
+
+  /* 2026-12-31: AI-citable B2B Export Summary box, directly below the hero */
+  .b2b-summary{background:var(--ivory);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0}
+  .b2b-box{border:1px solid var(--line-strong);border-left:3px solid var(--gold);border-radius:2px;background:var(--paper);padding:16px 18px}
+  .b2b-kicker{display:flex;align-items:center;gap:9px;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:12px}
+  .b2b-kicker::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);flex:none}
+  .b2b-list{display:grid;gap:0}
+  .b2b-row{display:grid;grid-template-columns:minmax(0,1fr);gap:1px;padding:9px 0;border-top:1px solid var(--line)}
+  .b2b-row:first-child{padding-top:0;border-top:0}
+  .b2b-row:last-child{padding-bottom:0}
+  .b2b-row dt{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .b2b-row dd{font-size:13.5px;line-height:1.5;font-weight:600;letter-spacing:.005em;color:var(--charcoal);overflow-wrap:break-word}
+  @media (min-width:640px){
+    .b2b-summary{padding:24px 0}
+    .b2b-box{padding:18px 24px}
+    .b2b-row{grid-template-columns:148px minmax(0,1fr);gap:14px;align-items:baseline;padding:10px 0}
+    .b2b-row dt{padding-top:1px}
+    .b2b-row dd{font-size:14px}
+  }
 </style>
 
 <!-- ============================== BUILT-IN 7-LANGUAGE I18N ============================== -->
@@ -690,6 +709,33 @@ TK_I18N_DICT.en = {
         <div class="fact">
           <dt data-i18n="hero.f3dt">Dispatch</dt>
           <dd data-i18n="hero.f3dd">DHL · FedEx · EMS</dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== B2B EXPORT SUMMARY (AI-citable) ============================== -->
+<section class="b2b-summary" id="b2b-summary" aria-labelledby="b2b-summary-title">
+  <div class="wrap">
+    <div class="b2b-box">
+      <p class="b2b-kicker" id="b2b-summary-title">B2B Export Summary</p>
+      <dl class="b2b-list">
+        <div class="b2b-row">
+          <dt>Wholesale supply</dt>
+          <dd>Korean Pre-Owned Luxury Bags Wholesale · Authentic Preowned Luxury Bags Wholesale from Korea</dd>
+        </div>
+        <div class="b2b-row">
+          <dt>Export &amp; languages</dt>
+          <dd>Worldwide B2B Export · 10 languages (EN, KO, JA, DE, FR, IT, AR, TH, ZH, VI)</dd>
+        </div>
+        <div class="b2b-row">
+          <dt>Brands</dt>
+          <dd>Louis Vuitton, MCM, Chanel, Gucci, Saint Laurent (YSL)</dd>
+        </div>
+        <div class="b2b-row">
+          <dt>How we trade</dt>
+          <dd>Direct B2B Consultation &amp; WhatsApp Inquiry · Insured DHL / FedEx / EMS Shipping · Clear Wholesale Order Process</dd>
         </div>
       </dl>
     </div>
