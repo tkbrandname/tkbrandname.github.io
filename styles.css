@@ -155,11 +155,29 @@ button,input,select,textarea{font:inherit;color:inherit}
     radial-gradient(85% 70% at 0% 100%, rgba(198,163,95,.13), transparent 62%),
     var(--espresso);
   color:var(--ivory);
-  padding:44px 0 52px;
+  padding:26px 0 44px;
   overflow:hidden;
 }
-.hero-grid{position:relative;display:grid;gap:32px;align-items:center}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:start}
 .hero-copy{min-width:0}
+.hero-head{min-width:0}
+/*
+   Home hero (2026-12-31): core value -> real stock photo -> WhatsApp -> free tools
+   -> other contacts -> answer -> facts, so everything buyer-critical sits in the first
+   mobile screen (390x844). Sub-page heroes (.hero-sub) are not affected.
+*/
+.hero-grid .hero-kicker{margin-bottom:12px}
+.hero-grid .hero-lead{margin-top:12px}
+.hero-grid .hero-actions{margin-top:0;gap:10px}
+.hero-grid .hero-actions .btn{flex:1 1 150px;min-height:46px;padding:0 14px;font-size:14px}
+.hero-grid .hero-actions .btn-gold{flex-basis:100%}
+.hero-grid .hero-tools{margin-top:10px}
+.hero-grid .hero-answer{margin-top:0}
+.hero-grid .hero-facts{margin-top:0}
+.hero-tools{display:flex;flex-wrap:wrap;gap:8px}
+.hero-tool{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 12px;border:1px solid rgba(226,203,152,.42);border-radius:10px;background:rgba(226,203,152,.07);color:#F4EEDF;text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.01em;line-height:1.2}
+.hero-tool:hover{border-color:var(--gold-soft);background:rgba(226,203,152,.14)}
+.hero-tool-tag{flex:none;border-radius:999px;background:var(--gold);color:#1B1509;padding:3px 7px;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;line-height:1.25}
 .hero-kicker{
   display:inline-flex;align-items:center;gap:10px;
   font-size:12.5px;letter-spacing:.11em;color:var(--gold-soft);
@@ -202,6 +220,7 @@ button,input,select,textarea{font:inherit;color:inherit}
   content:"";position:absolute;inset:6px;border:1px solid rgba(226,203,152,.22);pointer-events:none;
 }
 .plate-svg{width:100%;height:auto}
+.plate-photo{display:block;width:100%;height:190px;object-fit:cover;object-position:50% 40%}
 .plate-caption{
   display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;
   padding:10px 4px 4px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;
@@ -506,7 +525,19 @@ button,input,select,textarea{font:inherit;color:inherit}
   :root{--pad:32px}
   .site-header .header-cta{background:var(--gold);color:#1B1509}
   .hero{padding:68px 0 74px}
-  .hero-grid{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:52px}
+  .hero-grid{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);grid-template-areas:"head plate" "cta plate" "answer plate" "facts plate";gap:0 52px;align-items:center}
+  .hero-head{grid-area:head}
+  .hero-cta{grid-area:cta}
+  .hero-grid .plate{grid-area:plate;padding:18px}
+  .hero-grid .hero-kicker{margin-bottom:18px}
+  .hero-grid .hero-lead{margin-top:18px}
+  .hero-grid .hero-actions{margin-top:26px;gap:12px}
+  .hero-grid .hero-actions .btn{flex:0 0 auto;min-height:50px;padding:0 26px;font-size:15px}
+  .hero-grid .hero-actions .btn-gold{flex-basis:auto}
+  .hero-grid .hero-tools{margin-top:12px}
+  .hero-grid .hero-answer{grid-area:answer;margin-top:14px}
+  .hero-grid .hero-facts{grid-area:facts;margin-top:30px}
+  .plate-photo{height:auto;aspect-ratio:6 / 5}
   .hero-actions .btn{flex:0 0 auto}
   .hero.hero-sub{padding:40px 0 48px}
   .plate{padding:18px}
