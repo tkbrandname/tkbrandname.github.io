@@ -13,7 +13,8 @@
       mcm: { label: 'MCM', src: 'imgs/mcm.jpg', cols: 6, rows: 6 },
       chanel: { label: 'Chanel', src: 'imgs/chanel.jpg', cols: 5, rows: 2 },
       gucci: { label: 'Gucci', src: 'imgs/gucci.jpg', cols: 4, rows: 2 },
-      ysl: { label: 'Saint Laurent', src: 'imgs/ysl.jpg', cols: 4, rows: 1 }
+      ysl: { label: 'Saint Laurent', src: 'imgs/ysl.jpg', cols: 4, rows: 1 },
+      prada: { label: 'Prada', src: 'imgs/prada.jpg', cols: 4, rows: 2 }
     },
     tabs: [
       { key: 'all', label: 'All' },
@@ -21,7 +22,8 @@
       { key: 'mcm', label: 'MCM' },
       { key: 'chanel', label: 'Chanel' },
       { key: 'gucci', label: 'Gucci' },
-      { key: 'ysl', label: 'Saint Laurent' }
+      { key: 'ysl', label: 'Saint Laurent' },
+      { key: 'prada', label: 'Prada' }
     ],
     // [sku, brandKey, model, grade, spriteIndex]
     items: [
@@ -134,7 +136,14 @@
       ["TK-108","mcm","Cognac Visetos Black Handle Tote (A0242)","A",29],
       ["TK-109","mcm","Cognac Visetos Mini Pleated Hobo (K7693)","A",30],
       ["TK-110","mcm","Cognac Visetos Chain Baguette (Lime Stripe)","A",31],
-      ["TK-111","mcm","Cognac Visetos Lock Hobo Bag (03349)","A",32]
+      ["TK-111","mcm","Cognac Visetos Lock Hobo Bag (03349)","A",32],
+      ["TK-112","prada","Re-Edition 2005 Re-Nylon (1NE204, Nero)","",0],
+      ["TK-113","prada","Diagramme Quilted Leather Flap Shoulder Bag","",1],
+      ["TK-114","prada","Diagramme Quilted Leather Camera Bag","",2],
+      ["TK-115","prada","Re-Nylon & Saffiano Phone Pouch Crossbody (Black)","",3],
+      ["TK-116","prada","Re-Nylon & Saffiano Phone Pouch Crossbody (Navy, 2ZH108)","",4],
+      ["TK-117","prada","Logo Jacquard Drawstring Bucket Bag (1BH038)","",5],
+      ["TK-118","prada","Embossed Leather Drawstring Bucket Bag","",6]
     ]
   };
 
@@ -149,7 +158,7 @@
     "cat.live": "Unlocked · Live stock",
     "cat.heading": "Wholesale stock catalog",
     "cat.lockBtn": "Lock catalog",
-    "cat.note": "Current stock across five brands, updated regularly. Filter by brand, then tap <strong>Inquire</strong> on any piece to message us on Instagram DM and quote its SKU.",
+    "cat.note": "Current stock across six brands, updated regularly. Filter by brand, then tap <strong>Inquire</strong> on any piece to message us on Instagram DM and quote its SKU.",
     "cat.legend": "<b>Grade S</b> — Like New · <b>Grade A</b> — Good Condition · <b>Grade B</b> — Used (Signs of Wear)",
     "cat.tabsAria": "Filter catalog by brand",
     "cat.gridAria": "Stock items",
@@ -163,6 +172,8 @@
     "grade.S": "Like New",
     "grade.A": "Good Condition",
     "grade.B": "Used (Signs of Wear)",
+    "grade.tbc": "Grade on request",
+    "grade.tbcTitle": "Condition grade confirmed after 1:1 inspection in Seoul",
     "inq.title": "Item inquiry",
     "inq.close": "Close inquiry",
     "inq.msgAria": "Inquiry message to copy",
@@ -507,8 +518,13 @@
     if (!inqModal) return;
     inqSku.textContent = sku;
     inqTitle.textContent = model;
-    inqMeta.textContent = brandLabel + ' · ' + t('grade.label') + ' ' + grade + ' (' + gradeTitle(grade) + ')';
-    inqMsg.value = "Hi, I'm interested in " + sku + " (" + brandLabel + " " + model + ", Grade " + grade + "). Could you share wholesale terms and extra photos?";
+    if (grade) {
+      inqMeta.textContent = brandLabel + ' · ' + t('grade.label') + ' ' + grade + ' (' + gradeTitle(grade) + ')';
+      inqMsg.value = "Hi, I'm interested in " + sku + " (" + brandLabel + " " + model + ", Grade " + grade + "). Could you share wholesale terms and extra photos?";
+    } else {
+      inqMeta.textContent = brandLabel + ' · ' + t('grade.tbc');
+      inqMsg.value = "Hi, I'm interested in " + sku + " (" + brandLabel + " " + model + ", " + t('grade.tbc') + "). Could you share wholesale terms and extra photos?";
+    }
     inqHint.textContent = t('inq.hint');
     inqModal.hidden = false;
     if (inqClose) inqClose.focus();
@@ -607,9 +623,15 @@
     brand.className = 'stock-brand';
     brand.textContent = b.label;
     var g = document.createElement('span');
-    g.className = 'stock-grade g-' + grade.toLowerCase();
-    g.textContent = t('grade.label') + ' ' + grade;
-    g.title = gradeTitle(grade);
+    if (grade) {
+      g.className = 'stock-grade g-' + grade.toLowerCase();
+      g.textContent = t('grade.label') + ' ' + grade;
+      g.title = gradeTitle(grade);
+    } else {
+      g.className = 'stock-grade g-q';
+      g.textContent = t('grade.tbc');
+      g.title = t('grade.tbcTitle');
+    }
     head.appendChild(brand);
     head.appendChild(g);
     body.appendChild(head);
