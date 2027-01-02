@@ -238,6 +238,10 @@ button,input,select,textarea{font:inherit;color:inherit}
   letter-spacing:.01em;font-weight:500;
 }
 
+/* 2027-01-02: private catalog jump link under the hero subtitle (above the fold on mobile) */
+.hero-jump{margin-top:14px}
+.hero-jump .btn{min-height:44px;padding:0 20px;font-size:14px}
+
 /* Breadcrumb on sub-pages */
 .crumbs-wrap{padding-top:12px;padding-bottom:4px}
 .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:13px;color:var(--muted)}
